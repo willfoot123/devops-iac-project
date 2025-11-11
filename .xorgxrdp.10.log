@@ -1,0 +1,460 @@
+[  1172.426] 
+X.Org X Server 1.21.1.11
+X Protocol Version 11, Revision 0
+[  1172.426] Current Operating System: Linux test1 6.8.0-87-generic #88-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 11 09:28:41 UTC 2025 x86_64
+[  1172.426] Kernel command line: BOOT_IMAGE=/vmlinuz-6.8.0-87-generic root=/dev/mapper/ubuntu--vg-ubuntu--lv ro
+[  1172.426] xorg-server 2:21.1.12-1ubuntu1.5 (For technical support please see http://www.ubuntu.com/support) 
+[  1172.426] Current version of pixman: 0.42.2
+[  1172.426] 	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+[  1172.426] Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+[  1172.426] (++) Log file: ".xorgxrdp.10.log", Time: Tue Nov 11 16:01:12 2025
+[  1172.426] (++) Using config file: "/etc/X11/xrdp/xorg.conf"
+[  1172.426] (==) Using system config directory "/usr/share/X11/xorg.conf.d"
+[  1172.426] (**) Option "defaultserverlayout" "X11 Server"
+[  1172.426] (**) ServerLayout "X11 Server"
+[  1172.426] (**) |-->Screen "Screen (xrdpdev)" (0)
+[  1172.426] (**) |   |-->Monitor "Monitor"
+[  1172.427] (**) |   |-->Device "Video Card (xrdpdev)"
+[  1172.427] (**) |-->Input Device "xrdpMouse"
+[  1172.427] (**) |-->Input Device "xrdpKeyboard"
+[  1172.427] (**) Option "DontVTSwitch" "on"
+[  1172.427] (**) Option "AutoAddDevices" "off"
+[  1172.427] (**) Allowing byte-swapped clients
+[  1172.427] (**) Not automatically adding devices
+[  1172.427] (==) Automatically enabling devices
+[  1172.427] (==) Automatically adding GPU devices
+[  1172.427] (==) Automatically binding GPU devices
+[  1172.427] (==) Max clients allowed: 256, resource mask: 0x1fffff
+[  1172.427] (WW) The directory "/usr/share/fonts/X11/cyrillic" does not exist.
+[  1172.427] 	Entry deleted from font path.
+[  1172.427] (WW) The directory "/usr/share/fonts/X11/100dpi/" does not exist.
+[  1172.427] 	Entry deleted from font path.
+[  1172.427] (WW) The directory "/usr/share/fonts/X11/75dpi/" does not exist.
+[  1172.427] 	Entry deleted from font path.
+[  1172.427] (WW) The directory "/usr/share/fonts/X11/100dpi" does not exist.
+[  1172.427] 	Entry deleted from font path.
+[  1172.427] (WW) The directory "/usr/share/fonts/X11/75dpi" does not exist.
+[  1172.427] 	Entry deleted from font path.
+[  1172.427] (==) FontPath set to:
+	/usr/share/fonts/X11/misc,
+	/usr/share/fonts/X11/Type1,
+	built-ins
+[  1172.427] (==) ModulePath set to "/usr/lib/xorg/modules"
+[  1172.427] (II) Loader magic: 0x5604db576020
+[  1172.427] (II) Module ABI versions:
+[  1172.427] 	X.Org ANSI C Emulation: 0.4
+[  1172.427] 	X.Org Video Driver: 25.2
+[  1172.427] 	X.Org XInput driver : 24.4
+[  1172.427] 	X.Org Server Extension : 10.0
+[  1172.431] (II) systemd-logind: took control of session /org/freedesktop/login1/session/c5
+[  1172.433] (II) xfree86: Adding drm device (/dev/dri/card0)
+[  1172.433] (II) Platform probe for /sys/devices/pci0000:00/0000:00:0f.0/drm/card0
+[  1172.434] (EE) systemd-logind: failed to take device /dev/dri/card0: Operation not permitted
+[  1172.444] (--) PCI:*(0@0:15:0) 15ad:0405:15ad:0405 rev 0, Mem @ 0xe8000000/134217728, 0xfe000000/8388608, I/O @ 0x00001070/16, BIOS @ 0x????????/131072
+[  1172.444] (II) "glx" will be loaded. This was enabled by default and also specified in the config file.
+[  1172.444] (II) LoadModule: "dbe"
+[  1172.444] (II) Module "dbe" already built-in
+[  1172.444] (II) LoadModule: "ddc"
+[  1172.444] (II) Module "ddc" already built-in
+[  1172.444] (II) LoadModule: "extmod"
+[  1172.444] (II) Module "extmod" already built-in
+[  1172.444] (II) LoadModule: "glx"
+[  1172.444] (II) Loading /usr/lib/xorg/modules/extensions/libglx.so
+[  1172.445] (II) Module glx: vendor="X.Org Foundation"
+[  1172.445] 	compiled for 1.21.1.11, module version = 1.0.0
+[  1172.445] 	ABI class: X.Org Server Extension, version 10.0
+[  1172.445] (II) LoadModule: "int10"
+[  1172.445] (II) Loading /usr/lib/xorg/modules/libint10.so
+[  1172.445] (II) Module int10: vendor="X.Org Foundation"
+[  1172.445] 	compiled for 1.21.1.11, module version = 1.0.0
+[  1172.445] 	ABI class: X.Org Video Driver, version 25.2
+[  1172.445] (II) LoadModule: "record"
+[  1172.445] (II) Module "record" already built-in
+[  1172.445] (II) LoadModule: "vbe"
+[  1172.445] (II) Loading /usr/lib/xorg/modules/libint10.so
+[  1172.445] (II) Module int10: vendor="X.Org Foundation"
+[  1172.445] 	compiled for 1.21.1.11, module version = 1.0.0
+[  1172.445] 	ABI class: X.Org Video Driver, version 25.2
+[  1172.445] (II) LoadModule: "glamoregl"
+[  1172.445] (II) Loading /usr/lib/xorg/modules/libglamoregl.so
+[  1172.448] (II) Module glamoregl: vendor="X.Org Foundation"
+[  1172.448] 	compiled for 1.21.1.11, module version = 1.0.1
+[  1172.448] 	ABI class: X.Org ANSI C Emulation, version 0.4
+[  1172.448] (II) LoadModule: "xorgxrdp"
+[  1172.448] (II) Loading /usr/lib/xorg/modules/libxorgxrdp.so
+[  1172.448] (II) Module XORGXRDP: vendor="X.Org Foundation"
+[  1172.448] 	compiled for 1.21.1.5, module version = 0.9.19
+[  1172.448] 	ABI class: X.Org Video Driver, version 25.2
+[  1172.448] xorgxrdpSetup:
+[  1172.448] (II) LoadModule: "fb"
+[  1172.448] (II) Module "fb" already built-in
+[  1172.448] (II) LoadModule: "xrdpdev"
+[  1172.449] (II) Loading /usr/lib/xorg/modules/drivers/xrdpdev_drv.so
+[  1172.449] (II) Module XRDPDEV: vendor="X.Org Foundation"
+[  1172.449] 	compiled for 1.21.1.5, module version = 0.9.19
+[  1172.449] 	ABI class: X.Org Video Driver, version 25.2
+[  1172.449] xrdpdevSetup:
+[  1172.449] (II) LoadModule: "xrdpmouse"
+[  1172.449] (II) Loading /usr/lib/xorg/modules/input/xrdpmouse_drv.so
+[  1172.449] (II) Module XRDPMOUSE: vendor="X.Org Foundation"
+[  1172.449] 	compiled for 1.21.1.5, module version = 0.9.19
+[  1172.449] 	Module class: X.Org XInput Driver
+[  1172.449] 	ABI class: X.Org XInput driver, version 24.4
+[  1172.449] rdpmousePlug:
+[  1172.449] (II) LoadModule: "xrdpkeyb"
+[  1172.449] (II) Loading /usr/lib/xorg/modules/input/xrdpkeyb_drv.so
+[  1172.449] (II) Module XRDPKEYB: vendor="X.Org Foundation"
+[  1172.449] 	compiled for 1.21.1.5, module version = 0.9.19
+[  1172.449] 	Module class: X.Org XInput Driver
+[  1172.449] 	ABI class: X.Org XInput driver, version 24.4
+[  1172.449] rdpkeybPlug:
+[  1172.449] rdpIdentify:
+[  1172.449] (II) XRDPDEV: driver for xrdp: XRDPDEV
+[  1172.449] rdpDriverFunc: op 10
+[  1172.449] (WW) Falling back to old probe method for XRDPDEV
+[  1172.449] rdpProbe:
+[  1172.449] (II) Loading sub module "fb"
+[  1172.449] (II) LoadModule: "fb"
+[  1172.449] (II) Module "fb" already built-in
+[  1172.449] rdpProbe: found DRMDevice xorg.conf value [/dev/dri/renderD128]
+[  1172.449] rdpProbe: found DRI3 xorg.conf value [1]
+[  1172.449] (II) XRDPDEV(0): using default device
+[  1172.449] (WW) VGA arbiter: cannot open kernel arbiter, no multi-card support
+[  1172.449] rdpPreInit:
+[  1172.449] rdpPreInit: /dev/dri/renderD128 open failed
+[  1172.449] (**) XRDPDEV(0): Depth 24, (--) framebuffer bpp 32
+[  1172.449] (==) XRDPDEV(0): RGB weight 888
+[  1172.449] (==) XRDPDEV(0): Using gamma correction (1.0, 1.0, 1.0)
+[  1172.449] (==) XRDPDEV(0): Default visual is TrueColor
+[  1172.449] (==) XRDPDEV(0): DPI set to (96, 96)
+[  1172.449] (II) XRDPDEV(0): 	mode "640x480" ok
+[  1172.449] (II) XRDPDEV(0): 	mode "800x600" ok
+[  1172.449] (II) XRDPDEV(0): Virtual size is 800x600 (pitch 800)
+[  1172.449] (**) XRDPDEV(0):  Default mode "800x600": 36.0 MHz (scaled from 0.0 MHz), 35.2 kHz, 56.2 Hz
+[  1172.449] (II) XRDPDEV(0): Modeline "800x600"x0.0   36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.2 kHz d)
+[  1172.449] rdpScreenInit: virtualX 800 virtualY 600 rgbBits 8 depth 24
+[  1172.449] rdpScreenInit: pfbMemory bytes 1920000
+[  1172.449] rdpScreenInit: pfbMemory 0x7074321b6010
+[  1172.449] rdpSimdInit: assigning yuv functions
+[  1172.449] rdpSimdInit: cpuid ax 1 cx 0 return ax 0x00810f10 bx 0x02000800 cx 0xfef83203 dx 0x078bfbff
+[  1172.449] rdpSimdInit: sse2 amd64 yuv functions assigned
+[  1172.449] (==) XRDPDEV(0): Backing store enabled
+[  1172.450] rdpClientConInit: disconnect idle session after [0] sec
+[  1172.450] rdpClientConInit: kill disconnected [0] timeout [0] sec
+[  1172.450] rdpClientConInit: do_touchpad_scroll_hack [0]
+[  1172.450] rdpXvInit: depth 24
+[  1172.450] rdpScreenInit: out
+[  1172.450] (II) Initializing extension Generic Event Extension
+[  1172.450] (II) Initializing extension SHAPE
+[  1172.450] (II) Initializing extension MIT-SHM
+[  1172.450] (II) Initializing extension XInputExtension
+[  1172.450] (II) Initializing extension XTEST
+[  1172.450] (II) Initializing extension BIG-REQUESTS
+[  1172.450] (II) Initializing extension SYNC
+[  1172.450] (II) Initializing extension XKEYBOARD
+[  1172.450] (II) Initializing extension XC-MISC
+[  1172.450] (II) Initializing extension SECURITY
+[  1172.451] (II) Initializing extension XFIXES
+[  1172.451] (II) Initializing extension RENDER
+[  1172.451] (II) Initializing extension RANDR
+[  1172.451] (II) Initializing extension COMPOSITE
+[  1172.451] (II) Initializing extension DAMAGE
+[  1172.451] (II) Initializing extension MIT-SCREEN-SAVER
+[  1172.451] (II) Initializing extension DOUBLE-BUFFER
+[  1172.451] (II) Initializing extension RECORD
+[  1172.451] (II) Initializing extension DPMS
+[  1172.451] (II) Initializing extension Present
+[  1172.451] (II) Initializing extension DRI3
+[  1172.451] (II) Initializing extension X-Resource
+[  1172.451] (II) Initializing extension XVideo
+[  1172.451] (II) Initializing extension XVideo-MotionCompensation
+[  1172.451] (II) Initializing extension SELinux
+[  1172.451] (II) SELinux: Disabled on system
+[  1172.451] (II) Initializing extension GLX
+[  1172.452] (II) AIGLX: Screen 0 is not DRI2 capable
+[  1172.481] (II) IGLX: Loaded and initialized swrast
+[  1172.481] (II) GLX: Initialized DRISWRAST GL provider for screen 0
+[  1172.481] (II) Initializing extension XFree86-VidModeExtension
+[  1172.481] (II) Initializing extension XFree86-DGA
+[  1172.481] (II) Initializing extension XFree86-DRI
+[  1172.481] (II) Initializing extension DRI2
+[  1172.481] rdpCreateScreenResources:
+[  1172.511] (II) Using input driver 'XRDPMOUSE' for 'xrdpMouse'
+[  1172.511] (**) Option "CorePointer"
+[  1172.511] (**) xrdpMouse: always reports core events
+[  1172.511] rdpmousePreInit: drv 0x5604e79c9940 info 0x5604e7c8bf50, flags 0x0
+[  1172.511] (II) XINPUT: Adding extended input device "xrdpMouse" (type: Mouse, id 6)
+[  1172.511] rdpmouseControl: what 0
+[  1172.511] rdpmouseDeviceInit:
+[  1172.511] rdpmouseCtrl:
+[  1172.511] rdpRegisterInputCallback: type 1 proc 0x7074333d73a0
+[  1172.511] (**) xrdpMouse: (accel) keeping acceleration scheme 1
+[  1172.511] (**) xrdpMouse: (accel) acceleration profile 0
+[  1172.511] (**) xrdpMouse: (accel) acceleration factor: 2.000
+[  1172.511] (**) xrdpMouse: (accel) acceleration threshold: 4
+[  1172.511] rdpmouseControl: what 1
+[  1172.511] rdpmouseDeviceOn:
+[  1172.511] (II) Using input driver 'XRDPKEYB' for 'xrdpKeyboard'
+[  1172.511] (**) Option "CoreKeyboard"
+[  1172.511] (**) xrdpKeyboard: always reports core events
+[  1172.511] rdpkeybPreInit: drv 0x5604e79ca4a0 info 0x5604e7c8f060, flags 0x0
+[  1172.511] (II) XINPUT: Adding extended input device "xrdpKeyboard" (type: Keyboard, id 7)
+[  1172.511] rdpkeybControl: what 0
+[  1172.511] rdpkeybDeviceInit:
+[  1172.529] rdpkeybChangeKeyboardControl:
+[  1172.529] rdpkeybChangeKeyboardControl: autoRepeat on
+[  1172.529] rdpRegisterInputCallback: type 0 proc 0x707432833d60
+[  1172.529] rdpkeybControl: what 1
+[  1172.529] rdpkeybDeviceOn:
+[  1172.529] rdpkeybChangeKeyboardControl:
+[  1172.529] rdpkeybChangeKeyboardControl: autoRepeat on
+[  1172.556] (II) config/udev: Adding input device Power Button (/dev/input/event0)
+[  1172.556] (II) AutoAddDevices is off - not adding device.
+[  1172.556] (II) config/udev: Adding drm device (/dev/dri/card0)
+[  1172.556] (II) xfree86: Adding drm device (/dev/dri/card0)
+[  1172.556] (II) Platform probe for /sys/devices/pci0000:00/0000:00:0f.0/drm/card0
+[  1172.557] (EE) systemd-logind: failed to take device /dev/dri/card0: Operation not permitted
+[  1172.558] (II) config/udev: Adding input device VMware VMware Virtual USB Mouse (/dev/input/event4)
+[  1172.558] (II) AutoAddDevices is off - not adding device.
+[  1172.559] (II) config/udev: Adding input device VMware VMware Virtual USB Mouse (/dev/input/mouse2)
+[  1172.559] (II) AutoAddDevices is off - not adding device.
+[  1172.560] (II) config/udev: Adding input device AT Translated Set 2 keyboard (/dev/input/event1)
+[  1172.560] (II) AutoAddDevices is off - not adding device.
+[  1172.560] (II) config/udev: Adding input device VirtualPS/2 VMware VMMouse (/dev/input/event3)
+[  1172.560] (II) AutoAddDevices is off - not adding device.
+[  1172.561] (II) config/udev: Adding input device VirtualPS/2 VMware VMMouse (/dev/input/mouse1)
+[  1172.561] (II) AutoAddDevices is off - not adding device.
+[  1172.561] (II) config/udev: Adding input device VirtualPS/2 VMware VMMouse (/dev/input/event2)
+[  1172.562] (II) AutoAddDevices is off - not adding device.
+[  1172.562] (II) config/udev: Adding input device VirtualPS/2 VMware VMMouse (/dev/input/mouse0)
+[  1172.562] (II) AutoAddDevices is off - not adding device.
+[  1172.571] rdpDeferredRandR:
+[  1172.571] rdpResizeSession: width 1024 height 768
+[  1172.571]   calling RRScreenSizeSet
+[  1172.571] rdpRRScreenSetSize: width 1024 height 768 mmWidth 271 mmHeight 203
+[  1172.572] rdpRRGetInfo:
+[  1172.572]   screen resized to 1024x768
+[  1172.573]   RRScreenSizeSet ok 1
+[  1172.573] rdpResizeSession: width 1920 height 1200
+[  1172.573]   calling RRScreenSizeSet
+[  1172.573] rdpRRScreenSetSize: width 1920 height 1200 mmWidth 508 mmHeight 318
+[  1172.574] rdpRRGetInfo:
+[  1172.574]   screen resized to 1920x1200
+[  1172.580]   RRScreenSizeSet ok 1
+[  1172.580] rdpClientConGotConnection:
+[  1172.580] rdpClientConGotConnection: g_sck_accept ok new_sck 9
+[  1172.580] rdpClientConGetConnection: idle_disconnect_timeout set to non-positive value, idle timer turned off
+[  1172.580] rdpAddClientConToDev: adding first clientCon 0x5604e7ced630
+[  1172.580] rdpClientConProcessMsgVersion: version 0 0 0 1
+[  1172.580] rdpClientConProcessScreenSizeMsg: set width 1920 height 1200 bpp 32
+[  1172.580] rdpClientConAllocateSharedMemory: shmemid 34 shmemptr 0x707430608000 bytes 9216000
+[  1172.580] rdpClientConProcessMsgClientInput: invalidate x 0 y 0 cx 1920 cy 1200
+[  1172.580] KbdSync: toggling num lock
+[  1172.581] rdpkeybChangeKeyboardControl:
+[  1172.581] rdpkeybChangeKeyboardControl: autoRepeat on
+[  1172.629] rdpInDeferredRepeatCallback:
+[  1172.629] rdpkeybChangeKeyboardControl:
+[  1172.629] rdpkeybChangeKeyboardControl: autoRepeat off
+[  1172.629] rdpInDeferredRepeatCallback:
+[  1172.629] rdpkeybChangeKeyboardControl:
+[  1172.629] rdpkeybChangeKeyboardControl: autoRepeat off
+[  1172.681] rdpInDeferredRepeatCallback:
+[  1172.681] rdpkeybChangeKeyboardControl:
+[  1172.681] rdpkeybChangeKeyboardControl: autoRepeat off
+[  1172.694] rdpClientConProcessMsgClientInfo:
+[  1172.694]   got client info bytes 7072
+[  1172.694]   jpeg support 0
+[  1172.694]   offscreen support 1
+[  1172.694]   offscreen size 10485760
+[  1172.694]   offscreen entries 100
+[  1172.694]   client can not do offscreen to offscreen blits
+[  1172.694]   client can do new(color) cursor
+[  1172.694]   client can not do multimon
+[  1172.694] rdpRRSetRdpOutputs: numCrtcs 0 numOutputs 0 monitorCount 0
+[  1172.694] rdpRRSetRdpOutputs: add output 0 left 0 top 0 width 1920 height 1200
+[  1172.695] rdpLoadLayout: keylayout 0x00000809 variant  display 10
+[  1172.735] rdpkeybChangeKeyboardControl:
+[  1172.735] rdpkeybChangeKeyboardControl: autoRepeat on
+[  1172.735] rdpkeybChangeKeyboardControl:
+[  1172.735] rdpkeybChangeKeyboardControl: autoRepeat on
+[  1172.836] rdpInDeferredRepeatCallback:
+[  1172.836] rdpkeybChangeKeyboardControl:
+[  1172.836] rdpkeybChangeKeyboardControl: autoRepeat off
+[  1172.836] rdpInDeferredRepeatCallback:
+[  1172.836] rdpkeybChangeKeyboardControl:
+[  1172.836] rdpkeybChangeKeyboardControl: autoRepeat off
+[  1173.804] rdpRRGetInfo:
+[  1173.857] rdpkeybChangeKeyboardControl:
+[  1173.857] rdpkeybChangeKeyboardControl: autoRepeat on
+[  1173.857] rdpkeybChangeKeyboardControl:
+[  1173.857] rdpkeybChangeKeyboardControl: autoRepeat on
+[  1173.857] rdpkeybChangeKeyboardControl:
+[  1173.857] rdpkeybChangeKeyboardControl: autoRepeat on
+[  1173.857] rdpkeybChangeKeyboardControl:
+[  1173.857] rdpkeybChangeKeyboardControl: autoRepeat on
+[  1173.860] rdpRRCrtcGetGamma: 0x5604e7cebc20 0x5604e7ce2040 0x5604e7ce2440 0x5604e7ce2240
+[  1173.861] rdpRROutputSetProperty:
+[  1173.862] rdpRROutputGetProperty:
+[  1173.862] rdpRRCrtcGetGamma: 0x5604e7cebc20 0x5604e7ce2040 0x5604e7ce2440 0x5604e7ce2240
+[  1173.870] rdpkeybChangeKeyboardControl:
+[  1173.870] rdpkeybChangeKeyboardControl: autoRepeat on
+[  1173.870] rdpkeybChangeKeyboardControl:
+[  1173.870] rdpkeybChangeKeyboardControl: autoRepeat on
+[  1173.871] rdpkeybChangeKeyboardControl:
+[  1173.871] rdpkeybChangeKeyboardControl: autoRepeat on
+[  1173.871] rdpkeybChangeKeyboardControl:
+[  1173.871] rdpkeybChangeKeyboardControl: autoRepeat on
+[  1173.888] rdpkeybChangeKeyboardControl:
+[  1173.888] rdpkeybChangeKeyboardControl: autoRepeat on
+[  1173.888] rdpkeybChangeKeyboardControl:
+[  1173.888] rdpkeybChangeKeyboardControl: autoRepeat on
+[  1173.957] rdpInDeferredRepeatCallback:
+[  1173.957] rdpkeybChangeKeyboardControl:
+[  1173.957] rdpkeybChangeKeyboardControl: autoRepeat off
+[  1173.957] rdpInDeferredRepeatCallback:
+[  1173.957] rdpkeybChangeKeyboardControl:
+[  1173.957] rdpkeybChangeKeyboardControl: autoRepeat off
+[  1173.957] rdpInDeferredRepeatCallback:
+[  1173.957] rdpkeybChangeKeyboardControl:
+[  1173.957] rdpkeybChangeKeyboardControl: autoRepeat off
+[  1173.957] rdpInDeferredRepeatCallback:
+[  1173.957] rdpkeybChangeKeyboardControl:
+[  1173.957] rdpkeybChangeKeyboardControl: autoRepeat off
+[  1173.961] rdpRROutputGetProperty:
+[  1173.961] rdpRRCrtcGetGamma: 0x5604e7cebc20 0x5604e7ce2040 0x5604e7ce2440 0x5604e7ce2240
+[  1173.961] rdpRRGetInfo:
+[  1173.970] rdpInDeferredRepeatCallback:
+[  1173.970] rdpkeybChangeKeyboardControl:
+[  1173.970] rdpkeybChangeKeyboardControl: autoRepeat off
+[  1173.970] rdpInDeferredRepeatCallback:
+[  1173.970] rdpkeybChangeKeyboardControl:
+[  1173.970] rdpkeybChangeKeyboardControl: autoRepeat off
+[  1173.971] rdpInDeferredRepeatCallback:
+[  1173.971] rdpkeybChangeKeyboardControl:
+[  1173.971] rdpkeybChangeKeyboardControl: autoRepeat off
+[  1173.971] rdpInDeferredRepeatCallback:
+[  1173.971] rdpkeybChangeKeyboardControl:
+[  1173.971] rdpkeybChangeKeyboardControl: autoRepeat off
+[  1173.988] rdpInDeferredRepeatCallback:
+[  1173.988] rdpkeybChangeKeyboardControl:
+[  1173.988] rdpkeybChangeKeyboardControl: autoRepeat off
+[  1173.988] rdpInDeferredRepeatCallback:
+[  1173.988] rdpkeybChangeKeyboardControl:
+[  1173.988] rdpkeybChangeKeyboardControl: autoRepeat off
+[  1175.697] rdpkeybChangeKeyboardControl:
+[  1175.697] rdpkeybChangeKeyboardControl: autoRepeat off
+[  1175.697] rdpkeybChangeKeyboardControl:
+[  1175.697] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2521.522] rdpClientConProcessMsgClientInput: invalidate x 0 y 0 cx 1919 cy 1199
+[  2762.568] rdpClientConProcessMsgClientInput: invalidate x 0 y 0 cx 1919 cy 1199
+[  2767.147] rdpClientConProcessMsgClientInput: invalidate x 0 y 0 cx 1919 cy 1199
+[  2778.756] rdpClientConProcessMsgClientInput: invalidate x 0 y 0 cx 1919 cy 1199
+[  2780.838] rdpkeybChangeKeyboardControl:
+[  2780.838] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2780.840] rdpkeybChangeKeyboardControl:
+[  2780.840] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2781.708] rdpkeybChangeKeyboardControl:
+[  2781.709] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2781.710] rdpkeybChangeKeyboardControl:
+[  2781.710] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2782.460] rdpkeybChangeKeyboardControl:
+[  2782.461] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2782.462] rdpkeybChangeKeyboardControl:
+[  2782.462] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2782.656] rdpkeybChangeKeyboardControl:
+[  2782.657] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2782.657] rdpkeybChangeKeyboardControl:
+[  2782.657] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2837.862] rdpClientConProcessMsgClientInput: invalidate x 0 y 0 cx 1919 cy 1199
+[  2884.208] rdpClientConProcessMsgClientInput: invalidate x 0 y 0 cx 1919 cy 1199
+[  2908.533] rdpkeybChangeKeyboardControl:
+[  2908.534] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2908.535] rdpkeybChangeKeyboardControl:
+[  2908.535] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2909.443] rdpkeybChangeKeyboardControl:
+[  2909.443] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2909.444] rdpkeybChangeKeyboardControl:
+[  2909.445] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2910.143] rdpkeybChangeKeyboardControl:
+[  2910.143] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2910.144] rdpkeybChangeKeyboardControl:
+[  2910.144] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2910.344] rdpkeybChangeKeyboardControl:
+[  2910.344] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2910.346] rdpkeybChangeKeyboardControl:
+[  2910.346] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2915.769] rdpkeybChangeKeyboardControl:
+[  2915.770] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2915.771] rdpkeybChangeKeyboardControl:
+[  2915.771] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2916.339] rdpkeybChangeKeyboardControl:
+[  2916.339] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2916.340] rdpkeybChangeKeyboardControl:
+[  2916.340] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2925.237] rdpkeybChangeKeyboardControl:
+[  2925.237] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2925.239] rdpkeybChangeKeyboardControl:
+[  2925.239] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2925.577] rdpkeybChangeKeyboardControl:
+[  2925.577] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2925.579] rdpkeybChangeKeyboardControl:
+[  2925.579] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2926.533] rdpkeybChangeKeyboardControl:
+[  2926.534] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2926.535] rdpkeybChangeKeyboardControl:
+[  2926.535] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2926.714] rdpkeybChangeKeyboardControl:
+[  2926.714] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2926.716] rdpkeybChangeKeyboardControl:
+[  2926.716] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2966.342] rdpkeybChangeKeyboardControl:
+[  2966.343] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2966.344] rdpkeybChangeKeyboardControl:
+[  2966.344] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2966.919] rdpkeybChangeKeyboardControl:
+[  2966.919] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2966.921] rdpkeybChangeKeyboardControl:
+[  2966.921] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2967.709] rdpkeybChangeKeyboardControl:
+[  2967.709] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2967.710] rdpkeybChangeKeyboardControl:
+[  2967.710] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2967.873] rdpkeybChangeKeyboardControl:
+[  2967.873] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2967.875] rdpkeybChangeKeyboardControl:
+[  2967.875] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2973.156] rdpkeybChangeKeyboardControl:
+[  2973.156] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2973.158] rdpkeybChangeKeyboardControl:
+[  2973.158] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2973.717] rdpkeybChangeKeyboardControl:
+[  2973.718] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2973.720] rdpkeybChangeKeyboardControl:
+[  2973.720] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2974.558] rdpkeybChangeKeyboardControl:
+[  2974.558] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2974.560] rdpkeybChangeKeyboardControl:
+[  2974.560] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2974.828] rdpkeybChangeKeyboardControl:
+[  2974.828] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2974.830] rdpkeybChangeKeyboardControl:
+[  2974.830] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2984.623] rdpkeybChangeKeyboardControl:
+[  2984.624] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2984.625] rdpkeybChangeKeyboardControl:
+[  2984.625] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2985.183] rdpkeybChangeKeyboardControl:
+[  2985.184] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2985.185] rdpkeybChangeKeyboardControl:
+[  2985.185] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2985.366] rdpkeybChangeKeyboardControl:
+[  2985.366] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2985.367] rdpkeybChangeKeyboardControl:
+[  2985.367] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2988.200] rdpkeybChangeKeyboardControl:
+[  2988.200] rdpkeybChangeKeyboardControl: autoRepeat off
+[  2988.201] rdpkeybChangeKeyboardControl:
+[  2988.201] rdpkeybChangeKeyboardControl: autoRepeat off

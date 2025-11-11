@@ -1,0 +1,28 @@
+[20251111-16:01:12] [INFO ] Socket 12: AF_UNIX connection received
+[20251111-16:01:13] [INFO ] sound_process_output_format:
+[20251111-16:01:13] [INFO ]       wFormatNo       0
+[20251111-16:01:13] [INFO ]       wFormatTag      WAVE_FORMAT_PCM
+[20251111-16:01:13] [INFO ]       nChannels       2
+[20251111-16:01:13] [INFO ]       nSamplesPerSec  44100
+[20251111-16:01:13] [INFO ]       nAvgBytesPerSec 176400
+[20251111-16:01:13] [INFO ]       nBlockAlign     4
+[20251111-16:01:13] [INFO ]       wBitsPerSample  16
+[20251111-16:01:13] [INFO ]       cbSize          0
+[20251111-16:01:13] [INFO ] sound_process_output_format:
+[20251111-16:01:13] [INFO ]       wFormatNo       1
+[20251111-16:01:13] [INFO ]       wFormatTag      WAVE_FORMAT_PCM
+[20251111-16:01:13] [INFO ]       nChannels       2
+[20251111-16:01:13] [INFO ]       nSamplesPerSec  22050
+[20251111-16:01:13] [INFO ]       nAvgBytesPerSec 88200
+[20251111-16:01:13] [INFO ]       nBlockAlign     4
+[20251111-16:01:13] [INFO ]       wBitsPerSample  16
+[20251111-16:01:13] [INFO ]       cbSize          0
+[20251111-16:01:13] [INFO ] sound_process_training: round trip time 7
+[20251111-16:01:13] [INFO ] Detected remote smartcard 'SCARD'
+[20251111-16:01:13] [INFO ] Detected remote printer 'PRN5' (not supported)
+[20251111-16:01:13] [INFO ] Detected remote printer 'PRN7' (not supported)
+[20251111-16:01:13] [INFO ] Detected remote printer 'PRN6' (not supported)
+[20251111-16:01:13] [INFO ] Detected remote printer 'PRN4' (not supported)
+[20251111-16:01:13] [INFO ] Detected remote printer 'PRN3' (not supported)
+[20251111-16:01:13] [INFO ] Detected remote printer 'PRN2' (not supported)
+[20251111-16:29:04] [INFO ] Socket 18: AF_UNIX connection received
